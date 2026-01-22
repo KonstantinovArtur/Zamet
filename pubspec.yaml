@@ -88,3 +88,14 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+
+  assets:
+    - assets/images/meditation.png
+    - assets/images/home_header.png
+    - assets/images/atlantis_header.png
+    - assets/images/host_avatar.png
+    - assets/images/invite_icon.png
+    - assets/images/organizer_avatar.png
+    - assets/images/course_header.png
+    - assets/images/course_lesson.png
